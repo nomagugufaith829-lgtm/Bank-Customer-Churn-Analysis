@@ -104,9 +104,7 @@ The findings can help the bank develop targeted strategies to reduce customer ch
 
 **Dashboard**
 
-
-
-\* Dashboard screenshots are available in the images folder.
+![Bank Customer Churn Dashboard](images/dashboard.png)
 
 
 
